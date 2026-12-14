@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="A reflective three-card oracle reading drawn from a personal alphabet of ideas.">
+  <title>The Oracle Lexicon — A Three-Card Reading</title>
+  <link rel="stylesheet" href="https://use.typekit.net/nja2bwx.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="top">
+    <section class="reading-stage" id="reading" aria-label="Three-card oracle reading">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <div class="curtain curtain-left" aria-hidden="true"></div>
+      <div class="curtain curtain-right" aria-hidden="true"></div>
+      <div class="valance" aria-hidden="true"></div>
+      <header class="site-nav">
+        <a class="site-logo" href="#top"><span aria-hidden="true">✳</span> Oracle Lexicon</a>
+        <nav aria-label="Main navigation"><a href="#reading">Your reading</a><a href="#deck">Explore the deck</a></nav>
+      </header>
+      <div class="table" aria-hidden="true"><div class="table-inlay"></div></div>
+
+      <div class="spread" id="spread">
+        <article class="position" data-position="0">
+          <span class="position-label">I <i>·</i> THE ROOT</span>
+          <button class="oracle-card is-back" type="button" aria-label="Reveal the Root card">
+            <span class="card-inner"><span class="card-back"><span class="back-frame"><span class="back-corner back-corner-top">✧</span><span class="back-sigil">✳</span><span class="back-name">Oracle<br>Lexicon</span><span class="back-caption">A · Z</span><span class="back-corner back-corner-bottom">✧</span></span></span><span class="card-front"></span></span>
+          </button>
+          <p class="card-hint">What has shaped this moment</p>
+        </article>
+        <article class="position" data-position="1">
+          <span class="position-label">II <i>·</i> THE CURRENT</span>
+          <button class="oracle-card is-back" type="button" aria-label="Reveal the Current card">
+            <span class="card-inner"><span class="card-back"><span class="back-frame"><span class="back-corner back-corner-top">✧</span><span class="back-sigil">✳</span><span class="back-name">Oracle<br>Lexicon</span><span class="back-caption">A · Z</span><span class="back-corner back-corner-bottom">✧</span></span></span><span class="card-front"></span></span>
+          </button>
+          <p class="card-hint">What is asking for attention</p>
+        </article>
+        <article class="position" data-position="2">
+          <span class="position-label">III <i>·</i> THE OPENING</span>
+          <button class="oracle-card is-back" type="button" aria-label="Reveal the Opening card">
+            <span class="card-inner"><span class="card-back"><span class="back-frame"><span class="back-corner back-corner-top">✧</span><span class="back-sigil">✳</span><span class="back-name">Oracle<br>Lexicon</span><span class="back-caption">A · Z</span><span class="back-corner back-corner-bottom">✧</span></span></span><span class="card-front"></span></span>
+          </button>
+          <p class="card-hint">What may be ready to emerge</p>
+        </article>
+      </div>
+
+      <section class="reading-result" id="reading-result" aria-live="polite" hidden></section>
+
+      <div class="stage-invitation" aria-live="polite">
+        <span class="invitation-star" aria-hidden="true">✧</span>
+        <p id="stage-prompt">Choose a card to begin your reading</p>
+        <div class="reading-actions" id="reading-actions" hidden>
+          <button class="share-button" id="share-reading" type="button">Share reading <span aria-hidden="true">↗</span></button>
+          <button class="reshuffle-button" id="reshuffle" type="button">Shuffle &amp; lay again <span aria-hidden="true">↻</span></button>
+        </div>
+        <span class="share-status" id="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <a class="scroll-cue" href="#deck">EXPLORE THE ALPHABET <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="deck-section" id="deck" aria-labelledby="deck-title">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE FULL DECK</span><h2 id="deck-title">An alphabet of becoming</h2></div>
+        <p>Hover or focus a card to read its words.<br>Each one holds a different way in.</p>
+      </div>
+      <div class="deck-grid" id="deck-grid"></div>
+    </section>
+  </main>
+  <footer><span>THE ORACLE LEXICON</span><span>26 WORDS · ONE OPEN QUESTION</span></footer>
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
